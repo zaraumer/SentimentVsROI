@@ -121,5 +121,3 @@ Verify your API credentials and make sure your Reddit application is configured 
 ## Notes
 
 Typical analysis takes around **10–30 seconds**, depending on Reddit API response time and the amount of available data.
-
-This project was built as an exploration of whether online discussion and short-term market performance show measurable relationships. It is intended for educational purposes and should not be used as financial advice.
